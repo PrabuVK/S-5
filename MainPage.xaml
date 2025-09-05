@@ -1,0 +1,42 @@
+﻿<Page
+    x:Class="lab3_Prabu.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:lab3_Prabu"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="#FFD1E8E2">  <!-- choosing Background colour -->
+
+    <Grid>
+        <!-- Setting a Gradient Background -->
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="LightSkyBlue" Offset="0.0" />
+                <GradientStop Color="MediumSlateBlue" Offset="1.0" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <!-- BUTTONS for LED ON & OFF -->
+        <StackPanel Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+            <StackPanel Orientation="Horizontal" Spacing="20">
+                <Button x:Name="LED_ON" Content="ON LED" Height="58" Width="81" Background="#FF86EA18" Click="LED_ON_Click"/>
+                <TextBlock Text="Button to turn on the LED" FontSize="16" Foreground="White" Height="29"/>
+                <Button x:Name="LED_OFF" Content="OFF LED" Height="58" Width="81" Background="#FFF88DBB" Click="LED_OFF_Click"/>
+                <TextBlock Text="Button to turn on the LED" VerticalAlignment="Center" FontSize="16" Foreground="White" Width="190"/>            
+            </StackPanel>
+
+            <!-- TextBlock displaying messages -->
+            <TextBlock x:Name="MessageTextBlock" Text="HELLO LIGHT IS OFF" FontSize="24" Foreground="White" HorizontalAlignment="Center" FontWeight="Bold"/>
+        </StackPanel>
+
+        <!-- Adding Borders for design look -->
+        <Border BorderBrush="FloralWhite" BorderThickness="55" Margin="50.5">
+        </Border>
+        <Border BorderBrush="Black" BorderThickness="50" Margin="0">
+        </Border>
+        <Border BorderBrush="Black" BorderThickness="20" Margin="210">
+        </Border>
+
+    </Grid>
+</Page>
